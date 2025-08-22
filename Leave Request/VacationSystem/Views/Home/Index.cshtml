@@ -1,0 +1,270 @@
+﻿﻿@{
+    ViewData["Title"] = "Home Page";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet" />
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <title>@ViewData["Title"] - DernSupport</title>
+    <style>
+        .containerh1 {
+        display: flex; /* Use flexbox to align items side by side */
+        align-items: center;
+        /*justify-content: space-between;*/
+        padding: 10px 60px 10px 60px;
+        border-radius: 10px;
+        max-width: 80%;
+        width: 100%;
+        margin: 0 auto; /* Centers the container horizontally */
+        }
+
+        .containerh2 {
+        flex-direction: column;
+        }
+
+        .containerh1 h1 {
+        text-align: left;
+        margin: 10px 60px 0 50px; /*padding: top right bottom left; */
+        font-size: 3.5rem;
+        color: black; /* A blue color for a calm, modern look */
+        }
+
+        .containerh1 p {
+        color: var(--text-light);
+        text-align: center;
+        margin: 10px 50px 10px 0px;
+        text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="containerh1">
+        <h1>
+            Submit, Track, and Approve Your Time Off <br />
+            — All in One Place
+        </h1>
+
+        <containerh2>
+            <p>
+                Find a best solution for your business <br />
+                and grow up your business with us!
+            </p>
+
+            <div class="header__btns">
+                @if (User.Identity.IsAuthenticated)
+                {
+
+                }
+                else
+                {
+                    <button class="btn" onclick="location.href='https://localhost:7295/Identity/Account/Register'">JOIN US NOW</button>
+
+                }
+
+                </a>
+        </containerh2>
+
+    </div>
+
+    </div>
+    <div class="containerh1">
+        <header id="home">
+
+    </div>
+    </div>
+    </header>
+
+    <section class="sectionbanner__container banner__container">
+        <div class="banner__card">
+            <h4>8+</h4>
+            <p>Years Experience</p>
+        </div>
+        <div class="banner__card">
+            <h4>10K</h4>
+            <p>Happy Clients</p>
+        </div>
+        <div class="banner__card">
+            <h4>4.7</h4>
+            <p>Overall Ratings</p>
+        </div>
+    </section>
+
+    <section class="section__container destination__container" id="about">
+        <h2 class="section__header">Leave Request System</h2>
+        <p class="section__description">
+            Efficient and organized management of employee leave and exit requests
+        </p>
+        <div class="destination__grid">
+            <div class="destination__card">
+                
+                <div class="destination__card__details">
+                   
+
+                    <div class="destination__card">
+                        <img src="https://img.freepik.com/premium-vector/graphic-designer-is-working-computer_7496-1423.jpg" alt="service" />
+                        <div class="destination__card__details">
+                            <div>
+                                <h4>Submit Leave Requests</h4>
+                                <p>Quick and easy submission of various leave types</p>
+                            </div>
+                            <div class="destination__rating">
+                                <span><i class="ri-star-fill"></i></span>
+                                4.7
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination__card">
+                        <img src="https://www.cflowapps.com/wp-content/uploads/2023/05/srvice_request-management.jpg" alt="service" />
+                        <div class="destination__card__details">
+                            <div>
+                                <h4>Leave Request Tracking</h4>
+                                <p>Monitor the status of your leave applications easily</p>
+                            </div>
+                            <div class="destination__rating">
+                                <span><i class="ri-star-fill"></i></span>
+                                4.5
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="destination__card">
+                        <img src="https://itsm.tools/wp-content/uploads/2024/02/service-desk-advisor.png" alt="service" />
+                        <div class="destination__card__details">
+                            <div>
+                                <h4>Comprehensive Leave Management</h4>
+                                <p>Complete oversight and administration of employee leave requests</p>
+                            </div>
+                            <div class="destination__rating">
+                                <span><i class="ri-star-fill"></i></span>
+                                4.8
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="section__container journey__container" id="services">
+        <h2 class="section__header">Effortless Leave Management at Your Fingertips</h2>
+        <p class="section__description">
+            Simplified and efficient processing of leave and exit requests
+        </p>
+
+        <div class="journey__grid">
+            <div class="journey__card">
+                <div class="journey__card__bg">
+                    <span><i class="ri-computer-line"></i></span>
+                    <h4>Efficient Leave Processing</h4>
+                </div>
+                <div class="journey__card__content">
+                    <span><i class="ri-computer-line"></i></span>
+                    <h4>Fast and Reliable Approval</h4>
+                    <p>
+                        From submission to approval, our system ensures quick and trustworthy handling of all leave requests to keep operations smooth.
+                    </p>
+
+                </div>
+            </div>
+            <div class="journey__card">
+                <div class="journey__card__bg">
+                    <span><i class="ri-settings-2-line"></i></span>
+                    <h4>Custom Leave Management Solutions</h4>
+                </div>
+                <div class="journey__card__content">
+                    <span><i class="ri-settings-2-line"></i></span>
+                    <h4>Personalized Support Tailored to Your Needs</h4>
+                    <p>
+                        We design and implement leave management solutions specifically tailored to your organization’s requirements, ensuring efficient and hassle-free operations.
+                    </p>
+
+                </div>
+            </div>
+            <div class="journey__card">
+                <div class="journey__card__bg">
+                    <span><i class="ri-shield-check-line"></i></span>
+                    <h4>Reliable Data Protection</h4>
+                </div>
+                <div class="journey__card__content">
+                    <span><i class="ri-shield-check-line"></i></span>
+                    <h4>Securing Your Leave Request Information</h4>
+                    <p>
+                        We prioritize protecting your leave request data and maintaining its privacy with the highest security standards.
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section__container showcase__container" id="services">
+        <div class="showcase__image">
+            <img src="https://www.hrlineup.com/wp-content/uploads/2023/12/leave-management-software.jpg" alt="IT Services" />
+        </div>
+        <div class="showcase__content">
+            <h4>SIMPLIFY YOUR LEAVE MANAGEMENT</h4>
+            <p>
+                Streamline your organization's leave and exit processes with our comprehensive system. Whether it's submitting requests, tracking approvals, or managing leave balances, our platform is designed to meet your specific needs. Experience efficient leave management, transparent workflows, and dedicated support to keep your operations running smoothly.
+            </p>
+            <p>
+                With our leave management system as your trusted partner, handling leave requests has never been easier. Our expert team ensures seamless coordination from application to approval, providing insights and tools to help your business maintain productivity and employee satisfaction.
+            </p>
+
+            <div class="showcase__btn">
+                <button class="btn">
+                    CONTACT US NOW
+                    <span><i class="ri-arrow-right-line"></i></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section__container discover__container">
+        <h2 class="section__header">Discover Our Leave Management System</h2>
+        <p class="section__description">
+            See How Our Solution Simplifies Your Leave and Exit Processes
+        </p>
+
+        <div class="discover__grid">
+            <div class="discover__card">
+                <span><i class="ri-tools-line"></i></span>
+                <h4>Comprehensive Leave Management</h4>
+                <p>
+                    From request submission to approval, we provide complete solutions to handle all aspects of your leave process efficiently.
+                </p>
+
+            </div>
+            <div class="discover__card">
+                <span><i class="ri-settings-2-line"></i></span>
+                <h4>Customized Leave Solutions</h4>
+                <p>
+                    Tailored leave management designed to meet your organization's unique needs, ensuring smooth and efficient operations.
+                </p>
+
+            </div>
+            <div class="discover__card">
+                <span><i class="ri-shield-check-line"></i></span>
+                <h4>Advanced Data Protection</h4>
+                <p>
+                    Safeguard your leave data and personal information with our robust security measures against potential threats.
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+
+
+</body>
+</html>

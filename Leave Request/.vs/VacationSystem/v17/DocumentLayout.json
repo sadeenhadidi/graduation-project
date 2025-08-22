@@ -1,0 +1,914 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\requests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\requests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\controllers\\requestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\controllers\\requestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\areas\\identity\\data\\request.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\areas\\identity\\data\\request.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\requests\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\requests\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\requests\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\requests\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\requests\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\requests\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\requests\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\requests\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\controllers\\announcementscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\controllers\\announcementscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\areas\\identity\\data\\announcement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\areas\\identity\\data\\announcement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\areas\\identity\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\areas\\identity\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\announcements\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\announcements\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\requests\\createleave.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\requests\\createleave.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\announcements\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\announcements\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yarag\\OneDrive\\Desktop\\PersonalData.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\areas\\identity\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\areas\\identity\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\areas\\identity\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\areas\\identity\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\yarag\\Downloads\\VacationSystem\\VacationSystem\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\migrations\\20250524115101_otherreason.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\migrations\\20250524115101_otherreason.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\announcements\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\announcements\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\announcements\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\announcements\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\migrations\\20250510140811_null.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\migrations\\20250510140811_null.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\migrations\\20250510132351_ann.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\migrations\\20250510132351_ann.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\vacationsystem.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\vacationsystem.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\migrations\\20250415173149_addtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\migrations\\20250415173149_addtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\migrations\\20250310190034_admin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\migrations\\20250310190034_admin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\services\\mailjetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\services\\mailjetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\migrations\\20250310183051_request.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\migrations\\20250310183051_request.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\migrations\\20250308191529_a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\migrations\\20250308191529_a.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\migrations\\20250310190034_admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\migrations\\20250310190034_admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\migrations\\20250310183051_request.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\migrations\\20250310183051_request.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|c:\\users\\user\\downloads\\leave request\\leave request\\vacationsystem\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02A9680F-0CB1-43D0-8F21-DB78B2207869}|VacationSystem\\VacationSystem.csproj|solutionrelative:vacationsystem\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Requests\\Edit.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Requests\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Requests\\Edit.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Requests\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-10T19:33:54.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Request.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Data\\Request.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Areas\\Identity\\Data\\Request.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Data\\Request.cs",
+              "RelativeToolTip": "VacationSystem\\Areas\\Identity\\Data\\Request.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wBUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-08T20:08:37.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RequestsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Controllers\\RequestsController.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Controllers\\RequestsController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Controllers\\RequestsController.cs",
+              "RelativeToolTip": "VacationSystem\\Controllers\\RequestsController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA5wHIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:34:23.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Requests\\Index.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Requests\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Requests\\Index.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Requests\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-10T19:23:36.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADMDAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-08T19:32:01.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAEMAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-16T08:58:15.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Requests\\Create.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Requests\\Create.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Requests\\Create.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Requests\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAUwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-10T19:10:13.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Users\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-08T17:17:22.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Requests\\Details.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Requests\\Details.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Requests\\Details.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Requests\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-10T18:45:51.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Users\\Delete.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Users\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Users\\Delete.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Users\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-08T17:12:46.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Requests\\Delete.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Requests\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Requests\\Delete.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Requests\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-10T18:45:30.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "VacationSystem\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-08T17:08:12.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "VacationSystem\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-17T17:26:31.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "VacationSystem\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-15T15:47:00.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Users\\Create.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Users\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-08T17:18:29.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AnnouncementsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Controllers\\AnnouncementsController.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Controllers\\AnnouncementsController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Controllers\\AnnouncementsController.cs",
+              "RelativeToolTip": "VacationSystem\\Controllers\\AnnouncementsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T13:33:35.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Announcement.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Data\\Announcement.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Areas\\Identity\\Data\\Announcement.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Data\\Announcement.cs",
+              "RelativeToolTip": "VacationSystem\\Areas\\Identity\\Data\\Announcement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T13:12:42.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Areas\\Identity\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "VacationSystem\\Areas\\Identity\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T18:15:02.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "VacationSystem\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:35:58.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeToolTip": "VacationSystem\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:35:52.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "VacationSystem\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T15:51:40.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-15T15:39:39.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "VacationSystem\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-17T19:29:54.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Announcements\\Create.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Announcements\\Create.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Announcements\\Create.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Announcements\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T13:59:47.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "VacationSystem\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAkwHUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T15:52:32.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CreateLeave.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Requests\\CreateLeave.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Requests\\CreateLeave.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Requests\\CreateLeave.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Requests\\CreateLeave.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-15T17:09:18.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Announcements\\Index.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Announcements\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Announcements\\Index.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Announcements\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T13:54:09.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PersonalData.json",
+              "DocumentMoniker": "C:\\Users\\yarag\\OneDrive\\Desktop\\PersonalData.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\yarag\\OneDrive\\Desktop\\PersonalData.json",
+              "ToolTip": "C:\\Users\\yarag\\OneDrive\\Desktop\\PersonalData.json",
+              "RelativeToolTip": "..\\..\\..\\..\\yarag\\OneDrive\\Desktop\\PersonalData.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-11T12:49:07.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-22T09:51:36.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeToolTip": "VacationSystem\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-15T16:01:33.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "VacationSystem\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-30T16:51:49.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "VacationSystem\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-30T16:51:47.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "VacationSystem\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-30T16:51:45.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-22T09:51:39.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-29T12:27:08.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "RelativeToolTip": "VacationSystem\\Areas\\Identity\\Data\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-08T19:01:06.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "VacationSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\appsettings.json",
+              "RelativeToolTip": "VacationSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-08T19:05:57.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\yarag\\Downloads\\VacationSystem\\VacationSystem\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\yarag\\Downloads\\VacationSystem\\VacationSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\yarag\\Downloads\\VacationSystem\\VacationSystem\\Program.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\yarag\\Downloads\\VacationSystem\\VacationSystem\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T21:49:45.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20250524115101_otherreason.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250524115101_otherreason.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Migrations\\20250524115101_otherreason.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250524115101_otherreason.cs",
+              "RelativeToolTip": "VacationSystem\\Migrations\\20250524115101_otherreason.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T11:51:04.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Program.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Program.cs",
+              "RelativeToolTip": "VacationSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-08T19:51:53.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Announcements\\Delete.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Announcements\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Announcements\\Delete.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Announcements\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-14T14:16:35.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Announcements\\Edit.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Announcements\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Announcements\\Edit.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Announcements\\Edit.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-14T14:15:10.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "20250510140811_null.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250510140811_null.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Migrations\\20250510140811_null.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250510140811_null.cs",
+              "RelativeToolTip": "VacationSystem\\Migrations\\20250510140811_null.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T14:08:13.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "20250510132351_ann.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250510132351_ann.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Migrations\\20250510132351_ann.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250510132351_ann.cs",
+              "RelativeToolTip": "VacationSystem\\Migrations\\20250510132351_ann.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T13:23:58.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "VacationSystem\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "VacationSystem\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-22T09:11:29.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "20250415173149_addtime.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250415173149_addtime.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Migrations\\20250415173149_addtime.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250415173149_addtime.cs",
+              "RelativeToolTip": "VacationSystem\\Migrations\\20250415173149_addtime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T17:31:51.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "VacationSystem",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\VacationSystem.csproj",
+              "RelativeDocumentMoniker": "VacationSystem\\VacationSystem.csproj",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\VacationSystem.csproj",
+              "RelativeToolTip": "VacationSystem\\VacationSystem.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-16T10:03:31.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "VacationSystem\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:50:30.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20250310190034_admin.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250310190034_admin.Designer.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Migrations\\20250310190034_admin.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250310190034_admin.Designer.cs",
+              "RelativeToolTip": "VacationSystem\\Migrations\\20250310190034_admin.Designer.cs",
+              "ViewState": "AgIAAAYBAAAAAAAAAAAwwAsBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:50:24.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "20250310183051_request.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250310183051_request.Designer.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Migrations\\20250310183051_request.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250310183051_request.Designer.cs",
+              "RelativeToolTip": "VacationSystem\\Migrations\\20250310183051_request.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T18:49:55.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "MailjetService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Services\\MailjetService.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Services\\MailjetService.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Services\\MailjetService.cs",
+              "RelativeToolTip": "VacationSystem\\Services\\MailjetService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-15T18:28:15.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "VacationSystem\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-05T11:50:29.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20250310183051_request.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250310183051_request.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Migrations\\20250310183051_request.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250310183051_request.cs",
+              "RelativeToolTip": "VacationSystem\\Migrations\\20250310183051_request.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T18:30:54.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "20250310190034_admin.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250310190034_admin.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Migrations\\20250310190034_admin.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250310190034_admin.cs",
+              "RelativeToolTip": "VacationSystem\\Migrations\\20250310190034_admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T19:00:34.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "20250308191529_a.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250308191529_a.cs",
+              "RelativeDocumentMoniker": "VacationSystem\\Migrations\\20250308191529_a.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\Migrations\\20250308191529_a.cs",
+              "RelativeToolTip": "VacationSystem\\Migrations\\20250308191529_a.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-08T19:15:29.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "VacationSystem\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\User\\Downloads\\Leave Request\\Leave Request\\VacationSystem\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "VacationSystem\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-03-08T18:51:24.692Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

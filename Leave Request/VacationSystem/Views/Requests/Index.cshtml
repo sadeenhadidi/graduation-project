@@ -1,0 +1,123 @@
+﻿@using VacationSystem.Areas.Identity.Data
+@model IEnumerable<VacationSystem.Areas.Identity.Data.Request>
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Index</h1>
+@if (User.Identity.IsAuthenticated)
+{
+    if (User.IsInRole("Admin"))
+    {
+        <p></p>
+    }
+    else
+    {
+        <p>
+            <a asp-action="Create" class="btn btn-success">Create New</a>
+        </p>
+
+        <strong>AvailabelDays:  @ViewBag.AvailabelDays.ToString("F2")</strong>
+    }
+
+
+
+}
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>   
+                @Html.DisplayNameFor(model => model.Reason)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.StartDate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.EndDate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Status)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ApplicationUser.Email)
+
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model) {
+            <tr>
+                <td>
+                    @if (item.Reason == "AnotherReason")
+                    {
+                        @item.OtherReason
+                    }
+                    else
+                    {
+                        @Html.DisplayFor(modelItem => item.Reason)
+                    }
+                </td>
+
+                <td>
+                    @if (item.StartDate != null)
+                    {
+                        @Html.DisplayFor(modelItem => item.StartDate)
+
+                    }
+                    else
+                    {
+                        @Html.DisplayFor(modelItem => item.StartTime)
+
+                    }
+
+                </td>
+                <td>
+                    @if (item.EndDate != null)
+                    {
+                        @Html.DisplayFor(modelItem => item.EndDate)
+
+                    }
+                    else
+                    {
+                        @Html.DisplayFor(modelItem => item.EndTime)
+
+                    }
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Status)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.ApplicationUser.Email)
+                </td>
+                <td>
+                    @if (User.IsInRole("Admin"))
+
+                    {
+
+
+                        <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-info">Edit</a>
+
+                    }
+                    else
+                    {
+                        if (item.Status == Status.Approved || item.Status == Status.Rejected)
+                        {
+
+                        }
+                        else
+                        {
+                            <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-danger">Delete </a>
+
+                        }
+
+
+                    }
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
