@@ -1,0 +1,32 @@
+trigger:
+- main
+
+pool:
+  vmImage: 'windows-latest'
+
+variables:
+  buildConfiguration: 'Release'
+
+steps:
+- task: UseDotNet@2
+  inputs:
+    packageType: 'sdk'
+    version: '8.0.x'  # استخدمي نسخة 8 المناسبة لمشروعك
+    installationPath: $(Agent.ToolsDirectory)/dotnet
+
+- task: DotNetRestore@2
+  inputs:
+    command: 'restore'
+    projects: '**/*.csproj'
+
+- task: DotNetBuild@2
+  inputs:
+    projects: '**/*.csproj'
+    arguments: '--configuration $(buildConfiguration)'
+    version: '8.0.x'
+
+- task: DotNetTest@2
+  inputs:
+    projects: '**/*Tests.csproj'
+    arguments: '--configuration $(buildConfiguration)'
+    version: '8.0.x'
